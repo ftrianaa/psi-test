@@ -1,0 +1,30 @@
+- Jawaban untuk nomor 1, 2, dan 4A ada di folder psi-be, untuk lebih jelas bisa liat routingan-nya
+- Jawaban untuk nomor 4B ada di folder psi-fe
+
+- Jawaban nomor 3:
+`SELECT 
+	u.id AS user_id,
+	c.id AS company_id,
+	u.nama,
+	u.email,
+	u.telp,
+	c.company_code,
+	c.company_name
+FROM public.user u
+JOIN public.company c 
+ON u.id = c.user_id`
+
+-Jawaban nomor 4C:
+//dengan catatan length setiap array harus sama
+
+const color = ["merah","kuning","hijau","pink","ungu"]
+const products = ["baju","celana","topi","jaket","sepatu"]
+const tags = ["Diskon","Sale","Diskon","Sale","Sale"]
+
+let results = []
+
+for (let i = 0; i < products.length; i++){
+	results.push(`${products[i]} ${color[i]} ${tags[i]}`)
+}
+
+return results
